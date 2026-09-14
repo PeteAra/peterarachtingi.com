@@ -2,57 +2,6 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
-    slug: "turnkey-contractor-platform",
-    title: "Turnkey Contractor Platform",
-    client: "Turnkey",
-    summary:
-      "A product catalog and validation platform for trade contractors — websites, AI receptionists, quotes, scheduling, payments, and managed services sold before they're over-built.",
-    outcome:
-      "A contractor platform that validates demand before building the heavy machinery.",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Vercel",
-    ],
-    challenges: [
-      "Defining a broad product catalog without pretending unfinished modules are a full field-service OS",
-      "Making offerings trialable and trackable so demand drives what gets built",
-      "Balancing product modules with done-for-you managed services in one clear sales experience",
-    ],
-    solutions: [
-      "Eight product modules spanning website, AI receptionist, quotes, scheduling, CRM, payments, compliance, and BI",
-      "Managed services for SEO, lead gen, follow-up, reviews, and compliance administration",
-      "Interest and trial flows that measure what contractors actually pay for",
-    ],
-    results: [
-      "Live catalog at contractor-services-six.vercel.app",
-      "Clear path from product browse to interest capture",
-      "Validation-first model: define broadly, sell selectively, build when demand is real",
-    ],
-    image: {
-      src: "/projects/turnkey/hero.png",
-      alt: "Turnkey Contractor Platform homepage — The turnkey platform for running a contractor business",
-      width: 1024,
-      height: 645,
-    },
-    links: {
-      website: "https://contractor-services-six.vercel.app",
-      github: "https://github.com/PeteAra/contractor-services",
-    },
-    featured: true,
-    caseStudy: {
-      overview:
-        "Turnkey is a contractor business platform I built to sell and validate product and service offerings for trade contractors — websites, phones, quotes, scheduling, customers, payments, compliance, and the managed services around them — before over-building operational systems.",
-      challenge:
-        "Contractor software often ships as a finished OS nobody asked for. This project needed to look credible and sellable while staying honest that many modules are defined for trial and built only when demand shows up.",
-      solution:
-        "I built a Next.js marketing and catalog experience with clear product and managed-service modules, placeholder pricing, and interest/trial paths so every offering can be sold, measured, and prioritized by real contractor demand.",
-      results:
-        "The platform is live on Vercel with a focused hero, product catalog, and managed services — positioned as a sales desk and validation system, not a finished field-service OS.",
-    },
-  },
-  {
     slug: "spotra",
     title: "Spotra",
     client: "Spotra",
@@ -267,6 +216,57 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "turnkey-contractor-platform",
+    title: "Turnkey Contractor Platform",
+    client: "Turnkey",
+    summary:
+      "A product catalog and validation platform for trade contractors — websites, AI receptionists, quotes, scheduling, payments, and managed services sold before they're over-built.",
+    outcome:
+      "A contractor platform that validates demand before building the heavy machinery.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vercel",
+    ],
+    challenges: [
+      "Defining a broad product catalog without pretending unfinished modules are a full field-service OS",
+      "Making offerings trialable and trackable so demand drives what gets built",
+      "Balancing product modules with done-for-you managed services in one clear sales experience",
+    ],
+    solutions: [
+      "Eight product modules spanning website, AI receptionist, quotes, scheduling, CRM, payments, compliance, and BI",
+      "Managed services for SEO, lead gen, follow-up, reviews, and compliance administration",
+      "Interest and trial flows that measure what contractors actually pay for",
+    ],
+    results: [
+      "Live catalog at contractor-services-six.vercel.app",
+      "Clear path from product browse to interest capture",
+      "Validation-first model: define broadly, sell selectively, build when demand is real",
+    ],
+    image: {
+      src: "/projects/turnkey/hero.png",
+      alt: "Turnkey Contractor Platform homepage — The turnkey platform for running a contractor business",
+      width: 1024,
+      height: 645,
+    },
+    links: {
+      website: "https://contractor-services-six.vercel.app",
+      github: "https://github.com/PeteAra/contractor-services",
+    },
+    featured: true,
+    caseStudy: {
+      overview:
+        "Turnkey is a contractor business platform I built to sell and validate product and service offerings for trade contractors — websites, phones, quotes, scheduling, customers, payments, compliance, and the managed services around them — before over-building operational systems.",
+      challenge:
+        "Contractor software often ships as a finished OS nobody asked for. This project needed to look credible and sellable while staying honest that many modules are defined for trial and built only when demand shows up.",
+      solution:
+        "I built a Next.js marketing and catalog experience with clear product and managed-service modules, placeholder pricing, and interest/trial paths so every offering can be sold, measured, and prioritized by real contractor demand.",
+      results:
+        "The platform is live on Vercel with a focused hero, product catalog, and managed services — positioned as a sales desk and validation system, not a finished field-service OS.",
+    },
+  },
+  {
     slug: "vivant-woodcraft",
     title: "Vivant Custom Woodcraft",
     client: "Vivant Custom Woodcraft",
@@ -299,9 +299,9 @@ export const projects: Project[] = [
     ],
     image: {
       src: "/projects/vivant-woodcraft/hero.png",
-      alt: "Vivant Custom Woodcraft homepage — Premium Custom Woodcraft for Distinctive Homes",
+      alt: "Vivant Custom Woodcraft homepage — Private Clients and Trade Partners entry",
       width: 1024,
-      height: 567,
+      height: 527,
     },
     links: {
       website: "https://vivant-woodcraft.vercel.app",
@@ -318,7 +318,7 @@ export const projects: Project[] = [
       results:
         "The site is live on Vercel with a polished brand experience and interactive tools that guide homeowners toward a private consultation.",
     },
-  },
+  }
 ];
 
 export function getProjectBySlug(slug: string): Project | undefined {
