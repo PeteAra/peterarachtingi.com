@@ -2,6 +2,59 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
+    slug: "the-loony-bin",
+    title: "The Loony'Bin",
+    client: "The Loony'Bin",
+    summary:
+      "A shorefront cabin site for Lake Minnewawa, near McGregor, Minnesota — availability, booking requests, and a host dashboard for confirming stays.",
+    outcome:
+      "A booking site that lets guests request dates and lets the host confirm and collect payment.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Neon",
+      "Stripe",
+      "GSAP",
+    ],
+    challenges: [
+      "Turning a cabin stay into a direct booking path without an Airbnb-only funnel",
+      "Keeping availability, guest requests, and host decisions in one place",
+      "Making the lake and the new hot tub feel like the reason to book",
+    ],
+    solutions: [
+      "A marketing site for the peninsula stay, with seasonal photos and a clear path to request dates",
+      "Booking requests, host approval, and Stripe payment after a stay is confirmed",
+      "A host dashboard for requests, date blocks, and the pontoon add-on",
+    ],
+    results: [
+      "Live at theloonycabin.com",
+      "Guests can check nights and request a stay without leaving the site",
+      "The host confirms dates and collects payment from one dashboard",
+    ],
+    image: {
+      src: "/projects/loony-bin/hero.jpg",
+      alt: "The Loony'Bin on a snowy evening at Lake Minnewawa, with string lights and chairs by the water.",
+      width: 1200,
+      height: 630,
+    },
+    links: {
+      website: "https://www.theloonycabin.com",
+      github: "https://github.com/PeteAra/Loonybin",
+    },
+    featured: true,
+    caseStudy: {
+      overview:
+        "The Loony'Bin is a shorefront cabin at the end of a peninsula on Lake Minnewawa. I built the site so guests can see the stay, check nights, and request dates, and so the host can confirm and take payment.",
+      challenge:
+        "The cabin already lived on Airbnb. It needed its own site that felt like the place — the point, the loons, the hot tub — and a booking flow the host could actually run.",
+      solution:
+        "I built a Next.js site with Tailwind, Neon, and Stripe: seasonal storytelling, availability, booking requests, host approval, and payment after a stay is confirmed. A host dashboard covers requests, blocked dates, and the pontoon rental.",
+      results:
+        "The site is live at theloonycabin.com. Guests request nights on the site, and the host confirms and collects payment without handing the whole stay to a third-party listing.",
+    },
+  },
+  {
     slug: "spotra",
     title: "Spotra",
     client: "Spotra",
@@ -53,6 +106,56 @@ export const projects: Project[] = [
         "I built Spotra with Next.js, TypeScript, Tailwind, and Supabase: create a workspace calendar, open spots, share the link, and let people claim seats with Google sign-in.",
       results:
         "The product is live at spotra.dev with a focused landing experience and a working path to open a new workspace.",
+    },
+  },
+  {
+    slug: "vivant-woodcraft-b2b",
+    title: "Vivant Custom Woodcraft for Builders",
+    client: "Vivant Custom Woodcraft",
+    summary:
+      "A trade site for custom home builders, general contractors, and remodeling companies who need cabinetry fitted to the house.",
+    outcome:
+      "A builder-facing site that turns trade partners toward a project conversation.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+    ],
+    challenges: [
+      "Speaking to builders and contractors without sounding like a homeowner brochure",
+      "Showing the range of kitchens, baths, and built-ins without burying the ask",
+      "Keeping the relationship direct: one shop, one person on the cabinetry scope",
+    ],
+    solutions: [
+      "A builder-first homepage: custom cabinetry for the homes they build, based in Credit River, Minnesota",
+      "Portfolio, capabilities, and a contact path aimed at kitchens, baths, built-ins, and architectural woodwork",
+      "Copy and structure that keep Rodney Vivant as the person coordinating the work with the builder",
+    ],
+    results: [
+      "A distinct trade site, separate from the homeowner brand site",
+      "Clear path from the work to a project conversation",
+      "Positioned for custom home builders, general contractors, and remodeling companies",
+    ],
+    image: {
+      src: "/projects/vivant-woodcraft-b2b/hero.jpg",
+      alt: "Vivant Custom Woodcraft homepage — Custom cabinetry for the homes you build.",
+      width: 1024,
+      height: 639,
+    },
+    links: {
+      website: "https://vivantwoodcraft.com",
+    },
+    featured: true,
+    caseStudy: {
+      overview:
+        "Vivant Custom Woodcraft needed a site for the people who build the houses: custom home builders, general contractors, and remodeling companies. This is that trade site, separate from the homeowner experience.",
+      challenge:
+        "The homeowner site sells a private atelier. Builders need a different conversation — cabinetry that matches the house, scoped with the person doing the work, without a consumer brochure in the way.",
+      solution:
+        "I built a Next.js site with TypeScript, Tailwind, and Framer Motion aimed at trade partners: kitchens, baths, built-ins, and architectural woodwork, with portfolio, capabilities, and a direct contact path. It is based in Credit River, Minnesota.",
+      results:
+        "The builder site is live at vivantwoodcraft.com, with the work up front and a straight path to discuss a project.",
     },
   },
   {

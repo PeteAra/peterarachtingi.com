@@ -10,7 +10,7 @@ interface ProjectCardProps {
 }
 
 export function ProjectCard({ project }: ProjectCardProps) {
-  const href = project.links.website;
+  const href = project.links.website ?? project.links.github;
 
   if (!href) {
     return null;
@@ -23,7 +23,11 @@ export function ProjectCard({ project }: ProjectCardProps) {
         className={styles.card}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Visit ${project.title} website`}
+        aria-label={
+          project.links.website
+            ? `Visit ${project.title} website`
+            : `View ${project.title} on GitHub`
+        }
       >
         <div className={styles.imageWrap}>
           <Image

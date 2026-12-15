@@ -1,7 +1,7 @@
 import { Hero } from "@/components/sections/Hero";
 import { FeaturedProjects } from "@/components/sections/FeaturedProjects";
 import { Services } from "@/components/sections/Services";
-import { Skills } from "@/components/sections/Skills";
+// import { Skills } from "@/components/sections/Skills";
 import { Process } from "@/components/sections/Process";
 import { About } from "@/components/sections/About";
 import { AIConsultant } from "@/components/sections/AIConsultant";
@@ -17,7 +17,7 @@ export default function HomePage() {
       <Services />
       <Process />
       <About />
-      <Skills />
+      {/* <Skills /> */}
       <AIConsultant />
       <CTABanner
         title="Ready to grow your business online?"
