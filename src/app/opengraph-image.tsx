@@ -18,14 +18,14 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          background: "#09090b",
+          background: "#f6f1e7",
           fontFamily: "ui-sans-serif, system-ui, sans-serif",
         }}
       >
         <div
           style={{
             display: "flex",
-            color: "#3b82f6",
+            color: "#1c3140",
             fontSize: 22,
             fontWeight: 700,
             letterSpacing: "0.04em",
@@ -37,7 +37,7 @@ export default function OpenGraphImage() {
         <div
           style={{
             display: "flex",
-            color: "#fafafa",
+            color: "#2b2723",
             fontSize: 64,
             fontWeight: 800,
             letterSpacing: "-0.03em",
@@ -50,7 +50,7 @@ export default function OpenGraphImage() {
         <div
           style={{
             display: "flex",
-            color: "#a1a1aa",
+            color: "#5e574f",
             fontSize: 28,
             lineHeight: 1.4,
             maxWidth: 900,
