@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, Check, Sparkles } from "lucide-react";
+import { ArrowRight, Check, FileText, Sparkles } from "lucide-react";
 import { site } from "@/content/site";
 import { Container } from "@/components/layout/Container";
 import { Section } from "@/components/layout/Section";
@@ -98,18 +99,24 @@ function HeroGrid({ animated = false }: { animated?: boolean }) {
           <p>{site.shortBio}</p>
         </Item>
 
-        <Item className={styles.ctas} {...fadeUp}>
-          <Button href="#contact" variant="primary">
-            Start a Project
-            <ArrowRight size={16} aria-hidden="true" />
-          </Button>
-          <Button href="#work" variant="secondary">
-            View My Work
-          </Button>
-          <Button href="#ai-consultant" variant="ghost">
-            <Sparkles size={16} aria-hidden="true" />
-            Try the AI consultant
-          </Button>
+        <Item className={styles.actions} {...fadeUp}>
+          <div className={styles.ctas}>
+            <Button href="#contact" variant="primary">
+              Start a Project
+              <ArrowRight size={16} aria-hidden="true" />
+            </Button>
+            <Button href="#work" variant="secondary">
+              View My Work
+            </Button>
+            <Button href="#ai-consultant" variant="ghost">
+              <Sparkles size={16} aria-hidden="true" />
+              Try the AI consultant
+            </Button>
+          </div>
+          <Link href="/resume" className={styles.resumeLink}>
+            <FileText size={16} aria-hidden="true" />
+            View resume
+          </Link>
         </Item>
       </div>
 
