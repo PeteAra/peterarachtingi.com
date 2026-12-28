@@ -23,15 +23,15 @@ export function Footer() {
             <ul className={styles.links} role="list">
               {navLinks.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} className={styles.link}>
+                  <Link href={link.href} className={styles.link}>
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
               <li>
-                <a href="#contact" className={styles.link}>
+                <Link href="/#contact" className={styles.link}>
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </nav>

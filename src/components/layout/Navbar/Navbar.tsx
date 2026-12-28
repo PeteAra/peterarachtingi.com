@@ -2,14 +2,22 @@
 
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { site, navLinks } from "@/content/site";
 import { Button } from "@/components/ui/Button";
 import styles from "./Navbar.module.css";
 
-const SECTION_IDS = navLinks.map((link) => link.href.replace("#", ""));
+const SECTION_IDS = navLinks
+  .filter((link) => link.href.includes("#"))
+  .map((link) => link.href.split("#")[1]);
+
+function getSectionId(href: string) {
+  return href.includes("#") ? href.split("#")[1] : "";
+}
 
 export function Navbar() {
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("");
@@ -45,7 +53,7 @@ export function Navbar() {
     });
 
     return () => observers.forEach((o) => o.disconnect());
-  }, []);
+  }, [pathname]);
 
   useEffect(() => {
     if (mobileOpen) {
@@ -71,24 +79,26 @@ export function Navbar() {
 
         <ul className={styles.links} role="list">
           {navLinks.map((link) => {
-            const sectionId = link.href.replace("#", "");
-            const isActive = activeSection === sectionId;
+            const sectionId = getSectionId(link.href);
+            const isActive = sectionId
+              ? pathname === "/" && activeSection === sectionId
+              : pathname === link.href;
             return (
               <li key={link.href}>
-                <a
+                <Link
                   href={link.href}
                   className={`${styles.link} ${isActive ? styles.active : ""}`}
                   aria-current={isActive ? "page" : undefined}
                 >
                   {link.label}
-                </a>
+                </Link>
               </li>
             );
           })}
         </ul>
 
         <div className={styles.actions}>
-          <Button href="#contact" variant="primary" className={styles.cta}>
+          <Button href="/#contact" variant="primary" className={styles.cta}>
             Contact
           </Button>
           <button
@@ -112,23 +122,23 @@ export function Navbar() {
         <ul className={styles.mobileLinks} role="list">
           {navLinks.map((link) => (
             <li key={link.href}>
-              <a
+              <Link
                 href={link.href}
                 className={styles.mobileLink}
                 onClick={closeMobile}
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
           <li>
-            <a
-              href="#contact"
+            <Link
+              href="/#contact"
               className={styles.mobileLink}
               onClick={closeMobile}
             >
               Contact
-            </a>
+            </Link>
           </li>
         </ul>
       </div>

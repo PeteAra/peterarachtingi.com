@@ -23,9 +23,10 @@ export const site: SiteConfig = {
 };
 
 export const navLinks: NavLink[] = [
-  { label: "Work", href: "#work" },
-  { label: "Services", href: "#services" },
-  { label: "Process", href: "#process" },
-  { label: "About", href: "#about" },
-  // { label: "Skills", href: "#skills" },
+  { label: "Work", href: "/#work" },
+  { label: "Services", href: "/#services" },
+  { label: "Process", href: "/#process" },
+  { label: "About", href: "/#about" },
+  // { label: "Skills", href: "/#skills" },
+  { label: "Resume", href: "/resume" },
 ];

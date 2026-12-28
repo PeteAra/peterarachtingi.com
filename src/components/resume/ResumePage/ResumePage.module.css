@@ -1,0 +1,201 @@
+.article {
+  padding-top: calc(80px + var(--space-12));
+  padding-bottom: var(--section-padding);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.kicker {
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-3);
+}
+
+.name {
+  font-size: var(--text-hero);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.title {
+  margin-top: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  align-self: flex-start;
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.download:hover {
+  border-color: var(--color-border-hover);
+  background-color: var(--color-bg-subtle);
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+  padding-bottom: var(--space-10);
+  margin-bottom: var(--space-10);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.contactLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.contactLink:hover {
+  color: var(--color-text);
+}
+
+.section {
+  margin-bottom: var(--space-12);
+}
+
+.sectionTitle {
+  font-size: var(--text-small);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-4);
+}
+
+.prose {
+  color: var(--color-text-muted);
+  max-width: 72ch;
+}
+
+.roles {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.roleHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.roleTitle {
+  font-size: var(--text-card);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.roleMeta,
+.roleDates {
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-left: 1.15rem;
+  list-style: disc;
+  color: var(--color-text-muted);
+  max-width: 78ch;
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.skillGroup {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.skillTitle {
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.skillItems {
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 768px) {
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .roleHeader {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-6);
+  }
+
+  .roleDates {
+    flex-shrink: 0;
+  }
+
+  .skillGroup {
+    grid-template-columns: 12rem 1fr;
+    gap: var(--space-6);
+  }
+}
+
+@media print {
+  .article {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .download {
+    display: none;
+  }
+
+  .name,
+  .roleTitle,
+  .skillTitle {
+    color: #111;
+  }
+
+  .prose,
+  .title,
+  .roleMeta,
+  .roleDates,
+  .highlights,
+  .skillItems,
+  .contactLink {
+    color: #333;
+  }
+}
