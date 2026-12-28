@@ -1,6 +1,5 @@
-import { Download, Github, Linkedin, Mail, Phone } from "lucide-react";
+import { Download, Github, Globe, Linkedin, Mail, Phone } from "lucide-react";
 import { resume } from "@/content/resume";
-import { site } from "@/content/site";
 import { Container } from "@/components/layout/Container";
 import styles from "./ResumePage.module.css";
 
@@ -12,7 +11,8 @@ export function ResumePage() {
           <div>
             <p className={styles.kicker}>Resume</p>
             <h1 className={styles.name}>{resume.name}</h1>
-            <p className={styles.title}>{site.title}</p>
+            <p className={styles.title}>{resume.headline}</p>
+            <p className={styles.focus}>{resume.focus}</p>
           </div>
           <a href="/resume.pdf" className={styles.download} download>
             <Download size={16} aria-hidden="true" />
@@ -35,7 +35,7 @@ export function ResumePage() {
           </li>
           <li>
             <a
-              href={site.linkedin}
+              href={resume.linkedin}
               className={styles.contactLink}
               target="_blank"
               rel="noopener noreferrer"
@@ -46,7 +46,18 @@ export function ResumePage() {
           </li>
           <li>
             <a
-              href={site.github}
+              href={resume.website}
+              className={styles.contactLink}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Globe size={16} aria-hidden="true" />
+              {resume.websiteLabel}
+            </a>
+          </li>
+          <li>
+            <a
+              href={resume.github}
               className={styles.contactLink}
               target="_blank"
               rel="noopener noreferrer"
@@ -94,15 +105,11 @@ export function ResumePage() {
           <h2 id="resume-education" className={styles.sectionTitle}>
             Education
           </h2>
-          <div className={styles.roleHeader}>
-            <div>
-              <h3 className={styles.roleTitle}>{resume.education.degree}</h3>
-              <p className={styles.roleMeta}>
-                {resume.education.school} · {resume.education.location}
-              </p>
-            </div>
-            <p className={styles.roleDates}>{resume.education.year}</p>
-          </div>
+          <ul className={styles.highlights}>
+            {resume.education.map((entry) => (
+              <li key={entry}>{entry}</li>
+            ))}
+          </ul>
         </section>
 
         <section className={styles.section} aria-labelledby="resume-skills">
