@@ -28,5 +28,9 @@ export const navLinks: NavLink[] = [
   { label: "Process", href: "/#process" },
   { label: "About", href: "/#about" },
   // { label: "Skills", href: "/#skills" },
+];
+
+export const footerLinks: NavLink[] = [
+  ...navLinks,
   { label: "Resume", href: "/resume" },
 ];
