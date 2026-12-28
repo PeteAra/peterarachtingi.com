@@ -23,9 +23,20 @@ export function Footer() {
             <ul className={styles.links} role="list">
               {footerLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className={styles.link}>
-                    {link.label}
-                  </Link>
+                  {link.label === "Resume" ? (
+                    <a
+                      href={link.href}
+                      className={styles.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {link.label}
+                    </a>
+                  ) : (
+                    <Link href={link.href} className={styles.link}>
+                      {link.label}
+                    </Link>
+                  )}
                 </li>
               ))}
               <li>

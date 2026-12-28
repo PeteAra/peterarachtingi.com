@@ -32,5 +32,5 @@ export const navLinks: NavLink[] = [
 
 export const footerLinks: NavLink[] = [
   ...navLinks,
-  { label: "Resume", href: "/resume" },
+  { label: "Resume", href: "/peter-resume.html" },
 ];

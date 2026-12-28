@@ -41,10 +41,9 @@ export function Contact() {
                     label="GitHub profile"
                   />
                   <IconLink
-                    href="/resume"
+                    href="/peter-resume.html"
                     icon={FileText}
                     label="View resume"
-                    internal
                   />
                 </div>
               </div>

@@ -37,7 +37,7 @@ Add or edit projects in `src/content/projects.ts` and place screenshots in `publ
 Replace placeholder assets:
 
 - `public/images/headshot.png` — professional headshot
-- `public/resume.pdf` — your resume
+- `public/peter-resume.html` — standalone resume page
 - `public/og-image.svg` — Open Graph image (1200×630)
 - `public/projects/*/hero.png` — project screenshots
 

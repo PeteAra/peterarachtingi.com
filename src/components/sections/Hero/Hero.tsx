@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, Check, FileText, Sparkles } from "lucide-react";
 import { site } from "@/content/site";
@@ -113,10 +112,15 @@ function HeroGrid({ animated = false }: { animated?: boolean }) {
               Try the AI consultant
             </Button>
           </div>
-          <Link href="/resume" className={styles.resumeLink}>
+          <a
+            href="/peter-resume.html"
+            className={styles.resumeLink}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <FileText size={16} aria-hidden="true" />
             View resume
-          </Link>
+          </a>
         </Item>
       </div>
 

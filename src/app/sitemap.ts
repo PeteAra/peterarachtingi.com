@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${site.url}/resume`,
+      url: `${site.url}/peter-resume.html`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,
