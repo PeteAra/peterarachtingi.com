@@ -1597,8 +1597,12 @@
     margin: .55in;
   }
 
-  body {
+  html,
+  body,
+  body > div,
+  main {
     background: #fff !important;
+    background-color: #fff !important;
   }
 
   .no-print {
