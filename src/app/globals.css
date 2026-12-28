@@ -82,7 +82,7 @@ button {
   z-index: var(--z-skip);
   padding: var(--space-3) var(--space-4);
   background: var(--color-accent);
-  color: var(--color-text);
+  color: var(--color-bg);
   border-radius: var(--radius-md);
   font-weight: 600;
   transition: top var(--transition-fast);

@@ -1,24 +1,24 @@
 :root {
   /* Surfaces */
-  --color-bg: #09090b;
-  --color-bg-elevated: #111113;
-  --color-bg-subtle: #18181b;
-  --color-border: rgba(255, 255, 255, 0.08);
-  --color-border-hover: rgba(255, 255, 255, 0.16);
+  --color-bg: #f6f1e7;
+  --color-bg-elevated: #efe8da;
+  --color-bg-subtle: #e6ddd0;
+  --color-border: rgba(43, 39, 35, 0.1);
+  --color-border-hover: rgba(43, 39, 35, 0.2);
 
   /* Text */
-  --color-text: #fafafa;
-  --color-text-muted: #a1a1aa;
-  --color-text-subtle: #71717a;
+  --color-text: #2b2723;
+  --color-text-muted: #5e574f;
+  --color-text-subtle: #6e665d;
 
   /* Accent */
-  --color-accent: #3b82f6;
-  --color-accent-hover: #60a5fa;
-  --color-accent-muted: rgba(59, 130, 246, 0.12);
+  --color-accent: #1c3140;
+  --color-accent-hover: #2a4556;
+  --color-accent-muted: rgba(28, 49, 64, 0.1);
 
   /* Semantic */
-  --color-success: #22c55e;
-  --color-error: #ef4444;
+  --color-success: #157a3a;
+  --color-error: #b42318;
 
   /* Spacing */
   --space-1: 0.25rem;
@@ -58,8 +58,8 @@
   --section-padding: clamp(5rem, 10vw, 8rem);
 
   /* Shadows */
-  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.25);
-  --shadow-card-hover: 0 4px 8px rgba(0, 0, 0, 0.4), 0 16px 40px rgba(0, 0, 0, 0.3);
+  --shadow-card: 0 1px 2px rgba(43, 39, 35, 0.06), 0 8px 24px rgba(43, 39, 35, 0.08);
+  --shadow-card-hover: 0 4px 8px rgba(43, 39, 35, 0.08), 0 16px 40px rgba(43, 39, 35, 0.1);
 
   /* Transitions */
   --transition-fast: 150ms ease;

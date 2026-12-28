@@ -23,7 +23,7 @@
 
 .primary {
   background-color: var(--color-accent);
-  color: var(--color-text);
+  color: var(--color-bg);
   border: 1px solid transparent;
 }
 
