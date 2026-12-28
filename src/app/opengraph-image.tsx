@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Peter Arachtingi — Full-Stack Software Developer";
+export const alt = "Peter Arachtingi — Full-Stack Software Engineer";
 export const size = {
   width: 1200,
   height: 630,
@@ -32,7 +32,7 @@ export default function OpenGraphImage() {
             marginBottom: 28,
           }}
         >
-          FULL-STACK SOFTWARE DEVELOPER
+          FULL-STACK SOFTWARE ENGINEER
         </div>
         <div
           style={{
