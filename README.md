@@ -38,6 +38,7 @@ Replace placeholder assets:
 
 - `public/images/headshot.png` — professional headshot
 - `public/peter-resume.html` — standalone resume page
+- `public/Peter-M-Arachtingi-Resume.pdf` — downloadable resume PDF
 - `public/og-image.svg` — Open Graph image (1200×630)
 - `public/projects/*/hero.png` — project screenshots
 
