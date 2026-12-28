@@ -1,4 +1,4 @@
-import { Mail, Linkedin, Github } from "lucide-react";
+import { Mail, Linkedin, Github, FileText } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { Section } from "@/components/layout/Section";
 import { SectionHeader } from "@/components/layout/SectionHeader";
@@ -39,6 +39,11 @@ export function Contact() {
                     href={site.github}
                     icon={Github}
                     label="GitHub profile"
+                  />
+                  <IconLink
+                    href="/peter-resume.html"
+                    icon={FileText}
+                    label="View resume"
                   />
                 </div>
               </div>

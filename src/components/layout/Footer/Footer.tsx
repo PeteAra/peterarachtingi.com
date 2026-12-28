@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site, navLinks } from "@/content/site";
+import { site, footerLinks } from "@/content/site";
 import { Container } from "@/components/layout/Container";
 import { IconLink } from "@/components/ui/IconLink";
 import { Github, Linkedin } from "lucide-react";
@@ -21,17 +21,28 @@ export function Footer() {
 
           <nav aria-label="Footer navigation">
             <ul className={styles.links} role="list">
-              {navLinks.map((link) => (
+              {footerLinks.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} className={styles.link}>
-                    {link.label}
-                  </a>
+                  {link.label === "Resume" ? (
+                    <a
+                      href={link.href}
+                      className={styles.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {link.label}
+                    </a>
+                  ) : (
+                    <Link href={link.href} className={styles.link}>
+                      {link.label}
+                    </Link>
+                  )}
                 </li>
               ))}
               <li>
-                <a href="#contact" className={styles.link}>
+                <Link href="/#contact" className={styles.link}>
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </nav>
